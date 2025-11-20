@@ -1,0 +1,59 @@
+.questionCard {
+    /* Background and Text Color Update */
+    background-color: #1a1a1a; /* Dark background */
+    color: #ffffff; /* White text for contrast */
+    
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); /* Darker shadow for dark background */
+    
+    /* Responsiveness & Centering */
+    width: 90%; 
+    max-width: 750px; 
+    margin: 40px auto; /* Ensures centering on all screen sizes */
+    
+    text-align: center;
+}
+
+/* The outer container for the buttons */
+.optionsContainer {
+    display: flex;
+    flex-direction: column; /* Stacks vertically on mobile */
+    gap: 15px; /* Spacing between the buttons */
+    margin-top: 25px;
+}
+
+/* Base style for all answer buttons */
+.optionButton {
+    background-color: #f0f0f0;
+    color: #333;
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.2s ease-in-out; /* Smooth transitions for hover */
+    text-align: left;
+}
+
+.optionButton:hover {
+    background-color: #e6e6e6; /* Changes to a soft gray for highlighting */
+    transform: translateY(-2px); /* Lifts the button up 2 pixels */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+}
+
+/* This rule only applies when the screen is 768px or wider */
+@media (min-width: 768px) {
+    .optionsContainer {
+        display: grid;
+        /* Defines the grid structure: two columns (1fr 1fr) 
+           that take up equal fractional space. */
+        grid-template-columns: 1fr 1fr; 
+        gap: 20px; /* Adjusts the spacing between the tiles */
+    }
+
+    /* Optional: Make buttons align nicely in the grid cells */
+    .optionButton {
+        text-align: center;
+    }
+}
